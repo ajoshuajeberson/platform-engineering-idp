@@ -1,5 +1,6 @@
 replicaCount: 2
 
 image:
-  repository: ghcr.io/YOUR_GITHUB_ORG/demo-service
-  tag: latest
+  repository: demo-service
+  tag: local
+  pullPolicy: Never
