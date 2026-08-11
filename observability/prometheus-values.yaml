@@ -1,0 +1,8 @@
+# Values starter for kube-prometheus-stack.
+grafana:
+  enabled: true
+
+prometheus:
+  enabled: true
+  prometheusSpec:
+    retention: 7d

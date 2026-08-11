@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: demo-service
+  namespace: argocd
+spec:
+  project: platform-services
+  source:
+    repoURL: https://github.com/YOUR_GITHUB_ORG/platform-engineering-idp.git
+    targetRevision: main
+    path: service-template/skeleton/helm/demo-service
+    helm:
+      valueFiles:
+        - ../../../../gitops/environments/demo-service/values-dev.yaml
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: demo
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true

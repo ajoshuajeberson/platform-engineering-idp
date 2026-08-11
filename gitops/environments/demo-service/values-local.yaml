@@ -1,0 +1,6 @@
+replicaCount: 2
+
+image:
+  repository: demo-service
+  tag: local
+  pullPolicy: Never

@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: platform-idp
+  description: Self-service internal developer platform
+  tags:
+    - platform-engineering
+    - kubernetes
+    - gitops
+spec:
+  type: service
+  lifecycle: experimental
+  owner: platform-team
